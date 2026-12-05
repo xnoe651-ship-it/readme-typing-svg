@@ -202,7 +202,7 @@ Refer to [CONTRIBUTING.md](/CONTRIBUTING.md) for more details on contributing, i
 
 ## 🙋‍♂️ Support
 
-💙 If you like this project, give it a ⭐ and share it with friends!
+💙 If you like this project, give it a ⭐ and share it with friends! 
 
 <!-- markdownlint-disable MD033 -->
 <p align="left">
